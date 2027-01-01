@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/readme-assets/images/macusboot-readme-banner.png" alt="macUSBoot boot screen next to the text: Windows bootloader for macUSB" width="980">
+</p>
+
 # macUSBoot
 
 macUSBoot is a classic-BIOS bootloader that loads the original Microsoft
@@ -40,4 +44,4 @@ For boot errors and recovery guidance, see
 
 Licensed under the MIT License.
 
-Copyright © 2026 Krystian Pierz
+Copyright © 2026-2027 Krystian Pierz
